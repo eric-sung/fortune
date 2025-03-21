@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle fill="#8B5CF6" cx="100" cy="110" r="70" opacity="0.8"></circle>
+        <circle fill="#C4B5FD" cx="100" cy="110" r="50" opacity="0.6"></circle>
+        <path d="M100,30 C105.523,30 110,34.4772 110,40 L110,60 C110,65.5228 105.523,70 100,70 C94.4772,70 90,65.5228 90,60 L90,40 C90,34.4772 94.4772,30 100,30 Z" fill="#6D28D9"></path>
+        <path d="M70,180 L130,180 C135.523,180 140,184.477 140,190 C140,195.523 135.523,200 130,200 L70,200 C64.4772,200 60,195.523 60,190 C60,184.477 64.4772,180 70,180 Z" fill="#6D28D9"></path>
+        <path d="M100,180 L100,160 C130,160 155,135 155,110 C155,85 130,60 100,60 C70,60 45,85 45,110 C45,135 70,160 100,160 L100,180 Z" stroke="#6D28D9" stroke-width="4"></path>
+    </g>
+</svg>

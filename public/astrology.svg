@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200px" height="200px" viewBox="0 0 200 200" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle fill="#EDE9FE" cx="100" cy="100" r="80" opacity="0.5"></circle>
+        <circle fill="none" stroke="#8B5CF6" stroke-width="2" cx="100" cy="100" r="70"></circle>
+        <circle fill="#C4B5FD" cx="100" cy="100" r="10"></circle>
+        <circle fill="#C4B5FD" cx="100" cy="30" r="8"></circle>
+        <circle fill="#C4B5FD" cx="135" cy="135" r="8"></circle>
+        <circle fill="#C4B5FD" cx="65" cy="135" r="8"></circle>
+        <circle fill="#C4B5FD" cx="170" cy="100" r="8"></circle>
+        <circle fill="#C4B5FD" cx="30" cy="100" r="8"></circle>
+        <circle fill="#C4B5FD" cx="135" cy="65" r="8"></circle>
+        <circle fill="#C4B5FD" cx="65" cy="65" r="8"></circle>
+        <path d="M100,30 L100,100 M100,100 L135,135 M100,100 L65,135 M100,100 L170,100 M100,100 L30,100 M100,100 L135,65 M100,100 L65,65" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"></path>
+        <circle fill="none" stroke="#6D28D9" stroke-width="2" stroke-dasharray="5,5" cx="100" cy="100" r="90"></circle>
+    </g>
+</svg>

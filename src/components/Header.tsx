@@ -4,14 +4,6 @@ import Link from "next/link";
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-GDWPP92DP7"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-      
-        gtag('config', 'G-GDWPP92DP7');
-      </script>
       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5289681693639345"
      crossorigin="anonymous"></script>
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
